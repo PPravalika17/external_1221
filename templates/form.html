@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <style>
+        body{
+            text-align: center;;
+        }
+    </style>
+</head>
+<body>
+    <form action="/submit" method="post">
+        <label>User Name</label>
+        <input name="uname" type="text"><br><br
+        <label>Roll number</label>
+        <input name="rno" type="text"><br><br
+        <label>Mail Id</label>
+        <input name="email" type="email"><br><br>
+        <label>Year</label>
+        <select name="year">
+            <option value="1">I</option>
+            <option value="2">II</option>
+            <option value="3">III</option>
+            <option value="4">IV</option>
+       
+        </select><br><br>
+        <button type="submit">Submit</button>
+
+    </form>
+</body>
+</html>
